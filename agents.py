@@ -25,6 +25,7 @@ def planner_agent(source, destination, days, people):
     Include:
     - Suggested travel mode
     - Experience overview
+    """
 
     res = client.chat.completions.create(
         model="openai/gpt-4o-mini",
